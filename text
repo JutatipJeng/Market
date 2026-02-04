@@ -1,0 +1,5 @@
+npx prisma studio  
+ดูตารางข้อมูล
+
+npm run dev 
+เปิด back/front
